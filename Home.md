@@ -1,5 +1,10 @@
 # Welcome to the Open-LaTeX-Studio wiki!
 
+### Getting help
+Open LaTeX Studio is a relatively new project and it does not have a well-estabilished documentation yet. We will be happy to help you with any issues or problems you may encounter though, via our mailing list:
+* https://groups.google.com/forum/#!forum/open-latex-studio
+* open-latex-studio@googlegroups.com
+
 ### Info for developers
 * If you want to work on any feature or bug, please simply assign yourself to any issue and send a pull request, once you are done. 
 * To develop the application you should have NetBeans v8.0 or newer and JDK 8 or newer.
