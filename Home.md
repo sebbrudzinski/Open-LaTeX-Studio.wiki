@@ -6,6 +6,7 @@ Open LaTeX Studio is a relatively new project and it does not have a well-estabi
 * open-latex-studio@googlegroups.com
 
 ### Info for developers
+* If you have no idea how to get started, what tools to install, check this wiki page: [Setting up development environment](https://github.com/sebbrudzinski/Open-LaTeX-Studio/wiki/Setting-up-development-environment)
 * If you want to work on any feature or bug, please simply assign yourself to any issue and send a pull request, once you are done. 
 * To develop the application you should have NetBeans v8.0 or newer and JDK 8 or newer.
 * Before you can start working with the application, it might be necessary to set path to the LaTeX distribution you are using. You can do so in the Tools -> Options window.
