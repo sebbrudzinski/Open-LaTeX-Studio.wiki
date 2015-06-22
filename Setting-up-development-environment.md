@@ -40,7 +40,7 @@ If you find something interesting, that is not yet taken, please leave a comment
 LaTeX is not required to start the application, although its abilities will be limited to using the editor. To be able to generate PDF files and see preview of the documents, you must install LaTeX and set path to your LaTeX distribution in application settings (Tools -> Options).
 
 If you have no idea where to get LaTeX or which distribution to choose, here are the examples:
-Windows: http://miktex.org/download
-Windows: https://www.tug.org/protext/
-Linux (Debian/Ubuntu): sudo apt-get install texlive
-Linux (CentOS/RedHat): sudo yum install tetex
+* Windows: http://miktex.org/download
+* Windows: https://www.tug.org/protext/
+* Linux (Debian/Ubuntu): sudo apt-get install texlive
+* Linux (CentOS/RedHat): sudo yum install tetex
