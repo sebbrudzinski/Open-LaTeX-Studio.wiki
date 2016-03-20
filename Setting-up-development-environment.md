@@ -10,9 +10,9 @@ The code repository is located on **GitHub** - a powerful service that offers sp
 
 **Git** is an application that provides revision control, which is especially useful while working on a project with many contributors. You will need Git to get your local copy of the repository and to submit changes to the project. Get Git at https://git-scm.com/downloads
 
-## Download NetBeans IDE 8
+## Download NetBeans IDE 8.1
 
-**NetBeans** is one of the most popular Integrated Development Environment (IDE) on the world. It provides an editor with syntax highlight, code completion, ability to run and debug projects and more. Open LaTeX Studio is built using the NetBeans Platform framework - the same one that is used for the NetBeans IDE. For this reason, the NetBeans IDE provides a lot of tools, that make developing NetBeans platform based applications easier to develop. Therefore, we highly recommend using NetBeans IDE (in version 8) to develop the application. You can get NetBeans at: https://netbeans.org/downloads/
+**NetBeans** is one of the most popular Integrated Development Environment (IDE) on the world. It provides an editor with syntax highlight, code completion, ability to run and debug projects and more. Open LaTeX Studio is built using the NetBeans Platform framework - the same one that is used for the NetBeans IDE. For this reason, the NetBeans IDE provides a lot of tools, that make developing NetBeans platform based applications easier to develop. Therefore, we highly recommend using NetBeans IDE (in version 8.1) to develop the application. You can get NetBeans at: https://netbeans.org/downloads/
 
 ## Get your local copy of the repository
 
