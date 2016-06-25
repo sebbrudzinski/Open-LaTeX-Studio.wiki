@@ -22,3 +22,5 @@ Metadata includes things such as the title, description, filename, and source in
     </template>
 
 If you do not have information regarding a specific tag, for example the source of the template, then just leave out the source tags.
+
+NOTE: Please obtain authors permission when adding a new LaTex template.
