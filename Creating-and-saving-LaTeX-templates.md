@@ -1,10 +1,8 @@
-# Creating and saving your template
-
 This page describes how to create templates of your own and save them. It will provide instruction on the location in which to save and the .xml file in which you have to modify.
 
 # Saving your templates
 
-When you are satisfied with your .tex file or if you see something you want to use from the internet, just simply save the .tex file to the following directory:
+When you are satisfied with your .tex file or if you see something you want to use from the Internet, just simply save the .tex file to the following directory:
 
 `Open-LaTeX-Studio/OpenLaTeXStudio/Editor/src/main/resources/openlatexstudio/templates`
 
