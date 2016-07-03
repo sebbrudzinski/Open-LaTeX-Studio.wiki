@@ -6,7 +6,7 @@ When you are satisfied with your .tex file or if you see something you want to u
 
 `Open-LaTeX-Studio/OpenLaTeXStudio/Editor/src/main/resources/openlatexstudio/templates`
 
-NOTE: **Please always obtain authors permission** before adding a new LaTeX template to the code base.
+NOTE: **Please always obtain authors permission** before adding a new LaTeX template to the code base, in case the template does not belong to you.
 
 # Modifying the templates.xml file
 
