@@ -26,7 +26,7 @@ This will create a new directory, called Open-LaTeX-Studio, place all the projec
 
 After cloning, the filestructure will look like this in Explorer:
 
-![After git clone](http://hkalalo.github.io/Open-LaTeX-Studio/images/aftergitclone.jpeg)
+![After git clone1](http://hkalalo.github.io/Open-LaTeX-Studio/images/aftergitclone.jpeg)
 
 ## Start the application
 
