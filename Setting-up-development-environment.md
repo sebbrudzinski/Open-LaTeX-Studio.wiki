@@ -24,11 +24,27 @@ This will create a new directory, called Open-LaTeX-Studio, place all the projec
  
     git clone https://github.com/<your_user_name>/Open-LaTeX-Studio.git
 
+After cloning, the filestructure will look like this in Explorer:
+
+![After git clone](http://hkalalo.github.io/Open-LaTeX-Studio/images/aftergitclone.jpeg)
+
 ## Start the application
 
-Open NetBeans IDE and in the menu select File, Open project. Navigate to the directory, where you placed your local copy of the repository and select the project to open it in NetBeans. Once it gets loaded, you can view the project structure tree and all the files. To start the application, simply press F6 on your keyboard or right click the project and select "Run".
+Open NetBeans IDE and in the menu select File, Open project. Navigate to the directory, where you placed your local copy of the repository and select the project to open it in NetBeans. 
+Make sure when opening the project, the *Open Required Projects* option is checked 
 
-![Run NetBeans IDE](http://sebbrudzinski.github.io/Open-LaTeX-Studio/images/run.jpg)
+![NetBeans IDE open](http://hkalalo.github.io/Open-LaTeX-Studio/images/NetBeans_OpenProject.jpeg)
+
+Once it gets loaded, you can view the project structure tree and all the files.
+NetBeans will indicate that it can prime build the application or you can start the prime build yourself. It will download all necessary stuff.
+The end result should look like this:
+
+![NetBeans IDE Final](http://hkalalo.github.io/Open-LaTeX-Studio/images/netbeans_result.jpeg)
+
+
+
+
+
 
 ## Submit changes
 
@@ -37,10 +53,17 @@ If you find something interesting, that is not yet taken, please leave a comment
 
 ## Getting LaTeX distribution
 
-LaTeX is not required to start the application, although its abilities will be limited to using the editor. To be able to generate PDF files and see preview of the documents, you must install LaTeX and set path to your LaTeX distribution in application settings (Tools -> Options).
+LaTeX is not required to start the application, although its abilities will be limited to using the editor. To be able to generate PDF files and see preview of the documents, you must install LaTeX. 
 
 If you have no idea where to get LaTeX or which distribution to choose, here are the examples:
 * Windows: http://miktex.org/download
 * Windows: https://www.tug.org/protext/
 * Linux (Debian/Ubuntu): sudo apt-get install texlive
 * Linux (CentOS/RedHat): sudo yum install tetex
+
+Don't forget to set the path to your LaTeX distribution in the application settings of Open LaTeX Studio (use Tools -> Options).
+In the example below MikTeX for 64-bits Windows was installed, the distribution path then should be set to 
+[Install Path]*\MiKTeX 2.9\miktex\bin\x64*. If the [Install Path] is *c:\program files* it looks like this:
+![OpenLaTeXStudio LaTeX path](http://hkalalo.github.io/Open-LaTeX-Studio/images/LaTeXdistributionpath.jpeg)
+
+Use the Generate PDF button to see whether the distribution path has been set to the right path.
