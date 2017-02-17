@@ -54,6 +54,7 @@ If you find something interesting, that is not yet taken, please leave a comment
 ### Known issue: changes not reflected in application after changing code
 There is a known issue that changes are not visible in the application after you've changed the code and rebuilt it. You can fix this by running the clean task. Right-click the root project and choose "Clean". Then build the application again and run it. Now changes should be visible.
 
+
 ## Getting LaTeX distribution
 
 LaTeX is not required to start the application, although its abilities will be limited to using the editor. To be able to generate PDF files and see preview of the documents, you must install LaTeX. 
